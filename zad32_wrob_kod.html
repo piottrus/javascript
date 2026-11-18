@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrobel 2P</title>
+</head>
+<body>
+ <textarea cols="90" rows="24"> 
+<!DOCTYPE html> 
+<html lang="pl"> 
+  <head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title size="2xl">Zadanie 32 – Wróbel</title> 
+  </head> 
+<body bgcolor="yellow"> 
+  <div style="color:green;font-size:36px;"> 
+   <script type="text/javascript"> 
+              function autobus(marka,kolor,ilu_pasazerow) // początek konstruktora
+            { 
+            this.marka=marka; 
+            this.kolor=kolor; 
+            this.ilu_pasazerow=ilu_pasazerow;   
+            }                                             // koniec konstruktora
+
+            autobus.prototype.wypisz = function ()        // definicja metody
+        { 
+            alert(this.marka + " " + this.kolor+ " " + this.ilu_pasazerow); 
+        }; 
+
+  var pojazd1 = new autobus("Mercedes", "Czerwony", "10"); // nowy obiekt1
+  var pojazd2 = new autobus("Volkswagen", "Biały", "11"); // nowy obiekt2
+ 
+ pojazd1.wypisz(); // uruchomienie metody obiekt1
+ pojazd2.wypisz(); // uruchomienie metody obiekt2
+
+                document.write("Moje nazwisko to WRÓBEL  mam numer 23 a obiekt to autobus"+"<br>"); 
+                document.write("dostęp do pól pojazd1 i  pojazd2"+"<br>"); 
+                document.write("czyli wypisanie danych"+"<br>"); 
+ 
+ document.write("autobus pierwszy =>"+"   "+pojazd1.marka+"   "+pojazd1.kolor+"   "+pojazd1.ilu_pasazerow+"<br>"); 
+ document.write("autobus drugi =>"+"   "+pojazd2.marka+"   "+pojazd2.kolor+"   "+pojazd2.ilu_pasazerow+"<br>")
+
+ autobus.trasa = "Dąbrówki-Osiedle Jary"; // właściwość poza obiektem
+
+            autobus.autobus_pokaz_wrobel=function() // metoda poza obiektem
+            { alert("Trasa: " + this.trasa) } 
+                autobus.autobus_pokaz_wrobel();
+                 
+                            autobus_pokaz_wrobel();
+   </script> 
+ </div> 
+ <div style="color:blue;font-size:51px;"><br>    
+programowanie obiektowe: <br>
+Słowo kluczowe prototype stosowane jest do:<br> 
+Dodawania właściwości i metod do obiektu Array  <br> 
+
+Słowo kluczowe new stosowane jest do:<br> 
+Tworzenia nowego obiektu <br> 
+</div> 
+</body> 
+</html>
+</textarea> 
+    
+</body>
+</html>
