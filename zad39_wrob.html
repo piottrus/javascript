@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wróbel 39</title>
+</head>
+<body>
+  <script> 
+  document.write('<h1 style="color:green; size: 7">MENU</h1><br />');
+
+  document.write('<h1 style="color:red; size: 7">1. Czerwony</h1><br />');
+
+  document.write('<h1 style="color:blue; size: 7">2. Niebieski</h1><br />');
+
+    function fun_wro() { 
+      var x_wro = prompt("Podaj kolor lub liczbę:", ""); 
+        if(x_wro == 1 || x_wro.toLowerCase() == "czerwony") 
+        { 
+  document.write('<h1 style="color:red; size: 7">wczytałeś kolor czerwony</h1><br />');
+        } 
+        
+    else if(x_wro == 2 || x_wro.toLowerCase() == "niebieski") 
+        { 
+  document.write('<h6 style="color:blue; size: 1;">wczytałeś kolor niebieski</h6><br />'); 
+        } 
+  } 
+ </script> 
+ <input type="button" name="wrobel" value="Oblicz" onclick="fun_wro()" /> 
+    
+</body>
+</html>

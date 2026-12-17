@@ -1,0 +1,26 @@
+<!DOCTYPE html>  
+<html lang="pl-PL">  
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wróbel 40</title> 
+<body> 
+ <div style="color:red;font-size:50px;"> 
+    <script language="JavaScript"> 
+  var x=prompt("podaj argument x=",""); 
+               var x_wro=parseFloat(x).toFixed(2); 
+    document.write("wykonał Piotr Wróbel<br>");
+    document.write("czytany argument x="+x_wro+"<br>");     
+ 
+                 function f_wro(x_wro) { 
+                            if(x_wro>=2) {return 9;} 
+                            if((x_wro>=-2)&&(x_wro<0)) {return (x_wro+1)*(x_wro+1);}
+                            if((x_wro>=0)&&(x_wro<2)) {return x_wro*x_wro*x_wro;}
+                            if(x_wro<=-2) {return 1;} 
+                  } 
+ 
+               document.write("f(" + x_wro + ") ="+f_wro(x_wro).toFixed(2)+"<br>"); 
+ 
+           </script> 
+ </div> 
+ </body> 
+</html> 

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrobel 2P</title>
+</head>
+<body>
+ <textarea cols="90" rows="24"> 
+<!DOCTYPE html> 
+<html lang="pl"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Wróbel Z38</title> 
+
+    <style> 
+       #demo_wrobel { 
+       color: red; 
+       font-size: 40px;   
+      } 
+    </style> 
+
+</head>
+  <body style="text-align: center;">
+        <div style="font-size: 1cm; color: red;">Wróbel</div><br> 
+        <div style="font-size: 12mm; color: green;"> Pojęcie rozdzielczość ekranu/monitora oznacza liczbę pikseli, z których składa się obraz wyświetlany na monitorze, telewizorze lub innym wyświetlaczu. 
+                                                        Wyraża się ją w postaci dwóch liczb: szerokość × wysokość w pikselach. </div><br> 
+        <div style="font-size: 55px; color: blue;"> Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach oznacza liczbę pikseli CSS dostępnych w obszarze wyświetlania strony (tzw. viewport), 
+                                                        a nie fizyczną rozdzielczość ekranu urządzenia.</div><br> 
+        <p id="demo_wrobel"></p>
+
+        <script> 
+                var w = window.innerWidth; 
+                var h = window.innerHeight; 
+                var x = document.getElementById("demo_wrobel"); 
+                       x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + "."; 
+        </script>  
+
+        <script> 
+            document.write("<font color=silver size=7>Twoja rozdzielczość ekranu to:</font>"); 
+            document.write("<font color=silver size=7>"+screen.width+"</font>"); 
+            document.write("<font color=silver size=7> na </font>"); 
+            document.write("<font color=silver size=7>"+screen.height+"</font>"); 
+        </script>   
+
+   </body> 
+ </html> 
+<!--  Wróbel Z38_JS  --> 
+</textarea> 
+    
+</body>
+</html>
